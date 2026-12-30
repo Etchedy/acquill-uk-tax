@@ -1,0 +1,27 @@
+{
+  "name": "acquill-uk-tax",
+  "displayName": "Acquill UK Tax",
+  "version": "1.0.0",
+  "description": "UK tax research and calculators: tax Acts, HMRC manuals, GOV.UK guidance, dated rates, cited.",
+  "author": {
+    "name": "Acquill",
+    "email": "hello@acquill.com"
+  },
+  "homepage": "https://acquill.com/uk-tax-connector",
+  "repository": "https://github.com/Etchedy/acquill-uk-tax",
+  "license": "MIT",
+  "keywords": [
+    "tax",
+    "uk",
+    "hmrc",
+    "vat",
+    "accounting",
+    "mcp"
+  ],
+  "logo": "marketplace/logo.png",
+  "mcpServers": {
+    "acquill-uk-tax": {
+      "url": "https://tax-uk.acquill.com/mcp"
+    }
+  }
+}
