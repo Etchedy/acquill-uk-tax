@@ -1,4 +1,6 @@
 # Acquill UK Tax
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-etchedy-acquill-uk-tax-04553c9a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-etchedy-acquill-uk-tax-04553c9a)
+
 
 Search UK tax Acts, HMRC manuals and GOV.UK tax guidance from Claude, ChatGPT or any other AI app that takes MCP connectors. It is free, needs no sign-in or API key, and has no monthly limit.
 
