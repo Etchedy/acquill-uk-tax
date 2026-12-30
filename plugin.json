@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "acquill-uk-tax",
+  "displayName": "Acquill UK Tax",
+  "version": "1.0.0",
+  "description": "UK tax research and calculators: tax Acts, HMRC manuals, GOV.UK guidance, dated rates, cited.",
+  "author": {
+    "name": "Acquill (Meralvox Inc.)",
+    "url": "https://acquill.com"
+  },
+  "homepage": "https://acquill.com/uk-tax-connector",
+  "repository": "https://github.com/Etchedy/acquill-uk-tax",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://tax-uk.acquill.com/privacy",
+  "termsOfServiceUrl": "https://tax-uk.acquill.com/terms",
+  "keywords": [
+    "tax",
+    "uk",
+    "hmrc",
+    "vat",
+    "accounting",
+    "mcp"
+  ]
+}

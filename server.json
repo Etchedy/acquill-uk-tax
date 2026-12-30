@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.acquill.tax/uk-tax",
+  "title": "Acquill UK Tax",
+  "description": "UK tax research and calculators: tax Acts, HMRC manuals, GOV.UK guidance, dated rates, cited.",
+  "repository": {
+    "url": "https://github.com/Etchedy/acquill-uk-tax",
+    "source": "github"
+  },
+  "websiteUrl": "https://tax-uk.acquill.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tax-uk.acquill.com/mcp"
+    }
+  ]
+}

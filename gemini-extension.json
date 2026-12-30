@@ -1,0 +1,10 @@
+{
+  "name": "acquill-uk-tax",
+  "version": "1.0.0",
+  "description": "UK tax research and calculators: tax Acts, HMRC manuals, GOV.UK guidance, dated rates, cited.",
+  "mcpServers": {
+    "acquill-uk-tax": {
+      "httpUrl": "https://tax-uk.acquill.com/mcp"
+    }
+  }
+}
